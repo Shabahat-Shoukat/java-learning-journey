@@ -36,21 +36,21 @@ As a Software Engineering student, my goal is to build strong programming fundam
 
 
 
-\- \[ ] Java environment setup
+\- \[x] Java environment setup
 
-\- \[ ] Hello World
+\- \[x] Hello World
 
-\- \[ ] Print and println
+\- \[x] Print and println
 
-\- \[ ] Variables
+\- \[x] Variables
 
-\- \[ ] Basic data types
+\- \[x] Basic data types
 
-\- \[ ] String concatenation
+\- \[x] String concatenation
 
-\- \[ ] Variable reassignment
+\- \[x] Variable reassignment
 
-\- \[ ] Data types in depth
+\- \[x] Data types in depth
 
 \- \[ ] Type casting
 
@@ -67,8 +67,6 @@ As a Software Engineering student, my goal is to build strong programming fundam
 \- \[ ] Strings
 
 \- \[ ] Methods
-
-
 
 \### Phase 2 — Object-Oriented Programming
 
@@ -141,6 +139,4 @@ As a Software Engineering student, my goal is to build strong programming fundam
 
 
 Currently learning Java fundamentals. This repository will be updated as I progress through my learning journey.
-
-
 
