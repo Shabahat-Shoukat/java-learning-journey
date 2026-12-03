@@ -1,0 +1,23 @@
+# Compiled Java files
+*.class
+
+# Generated build folders
+build/
+dist/
+target/
+out/
+
+# Private NetBeans settings
+nbproject/private/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+/01-java-basics/JavaBasics/nbproject/private/
