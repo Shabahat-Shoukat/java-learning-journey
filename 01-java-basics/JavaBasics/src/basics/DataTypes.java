@@ -19,7 +19,7 @@ public class DataTypes {
         System.out.println("Student Enrolled: " + isEnrolled);
         System.out.println("Student ID: " + studentId);
         System.out.println("Student Attendance % : " + attendancePercentage);
-
+    
     }
-
+    
 }

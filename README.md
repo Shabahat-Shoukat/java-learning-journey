@@ -52,7 +52,7 @@ As a Software Engineering student, my goal is to build strong programming fundam
 
 \- \[x] Data types in depth
 
-\- \[ ] Type casting
+\- \[x] Type casting
 
 \- \[ ] Operators
 
