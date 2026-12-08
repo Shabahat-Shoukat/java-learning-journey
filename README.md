@@ -56,7 +56,7 @@ As a Software Engineering student, my goal is to build strong programming fundam
 
 \- \[x] Operators
 
-\- \[ ] User input
+\- \[x] User input
 
 \- \[ ] Conditional statements
 
