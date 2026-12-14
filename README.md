@@ -58,7 +58,7 @@ As a Software Engineering student, my goal is to build strong programming fundam
 
 \- \[x] User input
 
-\- \[ ] Conditional statements
+\- \[x] Conditional statements
 
 \- \[ ] Loops
 

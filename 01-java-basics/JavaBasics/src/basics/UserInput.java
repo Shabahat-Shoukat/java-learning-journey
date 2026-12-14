@@ -41,7 +41,6 @@ public class UserInput {
         System.out.println("Enrollment Status: " + isEnrolled);
         System.out.println("University Name: " + uniName);
 
-
 //        TASK #2: 
         System.out.print("-: Interactive marks calculator :-");
         System.out.println();
@@ -60,7 +59,7 @@ public class UserInput {
         int maxMarks = 300;
         System.out.println("Maximum Marks: " + maxMarks);
 
-        double average = (double)total / 3;
+        double average = (double) total / 3;
         System.out.println("Average: " + average);
 
         double percentage = ((double) total / maxMarks) * 100;
@@ -68,7 +67,6 @@ public class UserInput {
 
         long roundedPercentage = Math.round(percentage);
         System.out.println("Rounded Percentage: " + roundedPercentage + "%");
-
 
 //        TASK #3:
         System.out.println("-: Interactive examination eligibility system:-");
@@ -85,19 +83,19 @@ public class UserInput {
 
         System.out.print("Medical Exemption? : ");
         boolean hasMedicalExemption = input.nextBoolean();
-        
-        boolean meetsAttendance = attendancePercentage>=80;
-        System.out.println("Attendance at Least 80% : "+meetsAttendance);
-        
-        boolean hasPassed= obtainedMarks >=50;
-        System.out.println("Marks at Least 50: "+hasPassed);
-        
+
+        boolean meetsAttendance = attendancePercentage >= 80;
+        System.out.println("Attendance at Least 80% : " + meetsAttendance);
+
+        boolean hasPassed = obtainedMarks >= 50;
+        System.out.println("Marks at Least 50: " + hasPassed);
+
         boolean canSitExam = meetsAttendance && feesPaid;
-        System.out.println("Eligible For Exam: "+canSitExam);
+        System.out.println("Eligible For Exam: " + canSitExam);
         boolean attendanceOrExemption = meetsAttendance || hasMedicalExemption;
-        System.out.println("Attendance or Exemption: "+attendanceOrExemption);
+        System.out.println("Attendance or Exemption: " + attendanceOrExemption);
         boolean feesUnpaid = !feesPaid;
-        System.out.println("Fees Unpaid: "+feesUnpaid);
+        System.out.println("Fees Unpaid: " + feesUnpaid);
         input.nextLine();
 
 //        TASK #4:
